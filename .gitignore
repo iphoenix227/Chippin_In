@@ -1,0 +1,21 @@
+# Local overrides (copy from settings.example.bat)
+config/settings.bat
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+~$*
+*.bak
+*.swp
+
+# Windows junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor / OS
+.vscode/
+.idea/
+*.sublime-*
